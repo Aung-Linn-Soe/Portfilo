@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "works": "Works",
+    "contact": "Contact",
+    "menu": "メニュー"
+  },
+  "hero": {
+    "greeting": "こんにちは、",
+    "name": "Aung Linn Soe",
+    "role": "フルスタックエンジニア",
+    "tagline": "使いやすく、美しいプロダクトを\n一緒につくりましょう",
+    "cta_primary": "お仕事の相談をする",
+    "cta_secondary": "実績を見る",
+    "scroll": "スクロール"
+  },
+  "about": {
+    "section_label": "About",
+    "title": "自己紹介",
+    "bio": "Web開発を中心に、フロントエンドからバックエンドまで幅広く対応できるフルスタックエンジニアです。ユーザー体験を最優先に考え、パフォーマンスとアクセシビリティを意識した開発を行っています。新しい技術を積極的に取り入れながら、チームに貢献することを心がけています。",
+    "experience_label": "開発経験",
+    "experience_value": "3+ 年",
+    "projects_label": "プロジェクト数",
+    "projects_value": "20+",
+    "coffee_label": "コーヒー / 日",
+    "coffee_value": "∞",
+    "strengths_title": "得意なこと",
+    "strengths": [
+      "UI/UX を意識したフロントエンド開発",
+      "REST API / GraphQL の設計・実装",
+      "チーム開発・コードレビュー",
+      "パフォーマンス最適化"
+    ],
+    "download_resume": "履歴書をダウンロード"
+  },
+  "skills": {
+    "section_label": "Skills",
+    "title": "技術スタック",
+    "subtitle": "普段使っている技術と得意な領域",
+    "categories": {
+      "frontend": "フロントエンド",
+      "backend": "バックエンド",
+      "database": "データベース",
+      "devops": "DevOps / クラウド",
+      "tools": "ツール"
+    }
+  },
+  "works": {
+    "section_label": "Works",
+    "title": "制作実績",
+    "subtitle": "GitHubの公開リポジトリから自動取得",
+    "github_link": "GitHubで見る",
+    "demo_link": "デモを見る",
+    "stars": "スター",
+    "forks": "フォーク",
+    "no_description": "説明なし",
+    "loading": "読み込み中...",
+    "error": "リポジトリの取得に失敗しました"
+  },
+  "contact": {
+    "section_label": "Contact",
+    "title": "お問い合わせ",
+    "subtitle": "お仕事のご依頼・ご相談はこちらから",
+    "name_label": "お名前",
+    "name_placeholder": "山田 太郎",
+    "email_label": "メールアドレス",
+    "email_placeholder": "your@email.com",
+    "message_label": "メッセージ",
+    "message_placeholder": "お気軽にご相談ください",
+    "submit": "送信する",
+    "sending": "送信中...",
+    "success_title": "送信完了！",
+    "success_message": "お問い合わせありがとうございます。2〜3営業日以内にご返信いたします。",
+    "error_title": "送信エラー",
+    "error_message": "送信に失敗しました。しばらくしてからもう一度お試しください。",
+    "or_email": "またはメールで直接連絡"
+  },
+  "footer": {
+    "built_with": "Next.js で作成",
+    "rights": "All rights reserved."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "works": "Works",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "hero": {
+    "greeting": "Hi, I'm ",
+    "name": "Aung Linn Soe",
+    "role": "Full Stack Engineer",
+    "tagline": "Let's build something\nbeautiful together",
+    "cta_primary": "Get in Touch",
+    "cta_secondary": "View My Work",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "section_label": "About",
+    "title": "About Me",
+    "bio": "I'm a full-stack engineer with a passion for crafting user-friendly and visually compelling web applications. I prioritize user experience, performance, and accessibility in every project. I thrive in collaborative team environments and love staying up-to-date with the latest technologies.",
+    "experience_label": "Years of Experience",
+    "experience_value": "3+",
+    "projects_label": "Projects Completed",
+    "projects_value": "20+",
+    "coffee_label": "Coffees / Day",
+    "coffee_value": "∞",
+    "strengths_title": "What I Do Best",
+    "strengths": [
+      "Frontend development with great UX/UI",
+      "REST API / GraphQL design & implementation",
+      "Team collaboration & code review",
+      "Performance optimization"
+    ],
+    "download_resume": "Download Resume"
+  },
+  "skills": {
+    "section_label": "Skills",
+    "title": "Tech Stack",
+    "subtitle": "Technologies I work with regularly",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Database",
+      "devops": "DevOps / Cloud",
+      "tools": "Tools"
+    }
+  },
+  "works": {
+    "section_label": "Works",
+    "title": "My Projects",
+    "subtitle": "Auto-fetched from my GitHub repositories",
+    "github_link": "View on GitHub",
+    "demo_link": "Live Demo",
+    "stars": "Stars",
+    "forks": "Forks",
+    "no_description": "No description available",
+    "loading": "Loading...",
+    "error": "Failed to load repositories"
+  },
+  "contact": {
+    "section_label": "Contact",
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind? Let's talk!",
+    "name_label": "Name",
+    "name_placeholder": "John Doe",
+    "email_label": "Email",
+    "email_placeholder": "your@email.com",
+    "message_label": "Message",
+    "message_placeholder": "Tell me about your project...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success_title": "Message Sent!",
+    "success_message": "Thank you for reaching out. I'll get back to you within 2-3 business days.",
+    "error_title": "Send Error",
+    "error_message": "Failed to send. Please try again later.",
+    "or_email": "Or reach me directly by email"
+  },
+  "footer": {
+    "built_with": "Built with Next.js",
+    "rights": "All rights reserved."
+  }
+}
